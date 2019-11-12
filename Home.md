@@ -1,7 +1,7 @@
 Welcome to the Algorithms wiki!
 
-### Ett example på hur man använder min  binarySearch:
-```JAVA
+### An example on how you can use binarySearch:
+```
 1.	System.out.println(MyMath.binarySearch({1,2,3,4,5}, 2));
   	
 ```
