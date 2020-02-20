@@ -54,3 +54,13 @@ This function is used to find the angle between any 2 objects.
 5.	System.out.println(MyMath.angle(x,y,x2,y2));
   	
 ```
+
+### An example of how you can use factorial:
+This function is used to find the factorial of any number.
+
+```java
+1.      int x=5;
+
+2.	System.out.println(MyMath.factorial(x));
+  	
+```
