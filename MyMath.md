@@ -11,6 +11,16 @@ This function is used to make it easier for you to find any number in an array.
   	
 ```
 
+### An example of how you can use getCommon:
+This function is used to make it easier for you to get the most common element in an array.
+
+```java
+1.      int[] array={1,2,3,4,5};
+
+2.	System.out.println(MyMath.binarySearch(array));
+  	
+```
+
 ### An example of how you can use distance:
 This function is used to find the distance between any 2 objects.
 
