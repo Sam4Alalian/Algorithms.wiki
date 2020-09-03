@@ -4,7 +4,7 @@ Welcome to the Algorithms wiki!
 This function is used to make it easier for you to find any number in an array.
 
 ```java
-1.      int[] array={1,2,3,4,5};
+1.      int[] array={1,2,2,3,4,5};
 2.      int num=2;
 
 3.	System.out.println(MyMath.binarySearch(array, num));
